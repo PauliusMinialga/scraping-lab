@@ -1,0 +1,33 @@
+{
+  "name": "scraping-lab",
+  "version": "1.0.0",
+  "description": "A fullstack dev's first serious look at web scraping — static scraping, headless browsers, LLM extraction, RAG, and an MCP server, built in two days",
+  "scripts": {
+    "scrape:books": "tsx 01-static-scraper/src/index.ts",
+    "experiment:headers": "tsx 01-static-scraper/src/headers-experiment.ts",
+    "typecheck": "tsc --noEmit",
+    "demo:cheerio-fails": "tsx 02-browser-scraper/src/why-cheerio-fails.ts",
+    "scrape:quotes": "tsx 02-browser-scraper/src/scrape.ts",
+    "experiment:fingerprint": "tsx 02-browser-scraper/src/fingerprint-wall.ts",
+    "extract": "tsx 03-ai-pipeline/src/extract.ts",
+    "rag": "tsx 03-ai-pipeline/src/rag.ts",
+    "mcp": "tsx 04-mcp-server/src/server.ts",
+    "mcp:test": "tsx 04-mcp-server/src/smoke-test.ts"
+  },
+  "keywords": ["web-scraping", "playwright", "cheerio", "llm", "rag", "mcp", "typescript"],
+  "author": "Paulius Minialga",
+  "license": "MIT",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.1.1",
+    "tsx": "^4.23.1",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.112.3",
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "cheerio": "^1.2.0",
+    "playwright": "^1.61.1",
+    "zod": "^4.4.3"
+  }
+}
