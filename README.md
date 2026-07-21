@@ -112,3 +112,8 @@ or test pages built for exactly this purpose, at low volume, with delays. The
 fingerprinting experiment *observes* detection — it doesn't bypass anything. Anti-bot
 systems on real sites are someone's infrastructure; understanding the mechanism is
 the point, defeating it is not.
+
+---
+
+If you'd like to read more, I wrote about this on my blog:
+[pauliusminialga.com/writing/scraping-lab](https://www.pauliusminialga.com/writing/scraping-lab)
